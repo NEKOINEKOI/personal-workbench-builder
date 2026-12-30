@@ -1,5 +1,9 @@
 # Personal Workbench Builder Skill
 
+<!-- TOMOAI:LANG:BEGIN -->
+**中文** · [English](README.en.md)
+<!-- TOMOAI:LANG:END -->
+
 在写代码之前，把需求想清楚的 skill。
 
 大多数 AI 编程的翻车，不是代码写得烂，是**需求没搞清楚就让 AI 动手了**——做出来发现不是自己想要的，返工三轮还不如从零开始。
@@ -31,7 +35,7 @@ skill 会先判断你要做的是哪一类：
 
 类型判断错了，后面全白费。
 
-## 16 个阶段
+## 17 个阶段（0–16）
 
 | 阶段 | 干什么 |
 |------|--------|
@@ -94,28 +98,24 @@ Agent 不支持 Skill 也没关系，直接把 `SKILL.md` 贴进对话即可。
     └── scenario-tests.md                 # 七组压力测试场景
 ```
 
-## 许可协议
-
-本项目仅用于**个人学习与研究**，**禁止任何形式的商业使用**。
-
-- ✅ **允许**：个人学习、研究、复制、修改、非商业性分享
-- ❌ **禁止**：销售、出租、集成到付费产品、提供有偿服务、任何商业环境使用
-- 📋 **要求**：保留原作者署名
-
-详见 [LICENSE](LICENSE)。
-
+<!-- TOMOAI:FOOTER:BEGIN -->
 ---
 
-<div align="center">
+## 关于作者与许可
 
-**扫码关注公众号「智井AI」**
+我是智井（TOMOAI），AI 自媒体博主，运营微信公众号「智井AI」与同名视频号，内容以 AI 工具测评和实战方法为主。
 
-<img src="https://raw.githubusercontent.com/NEKOINEKOI/tomoai-skills/main/docs/zhijing-ai-qrcode.png" alt="智井AI 公众号二维码" width="240" />
-
-</div>
+本项目及 TOMOAI 其他开放项目**仅供个人学习与自用，禁止商用**（包括但不限于销售、出租、集成进付费产品、对外提供有偿服务、在商业环境中使用）。第三方依赖、工具与素材遵循各自许可。完整条款见 [LICENSE](LICENSE)。
 
 <div align="center">
 
-Made by [@NEKOINEKOI](https://github.com/NEKOINEKOI)
+| 微信公众号 · 智井AI | 微信视频号 · 智井AI |
+| :---: | :---: |
+| <img src="assets/brand/wechat-public-account.png" alt="智井AI 公众号二维码" width="220" /> | <img src="assets/brand/video-channel.png" alt="智井AI 视频号二维码" width="220" /> |
+
+扫码关注，获取 AI 工具测评与实战更新。项目对你有帮助，可以给个 Star。
+
+[@NEKOINEKOI](https://github.com/NEKOINEKOI) · 智井AI · TOMOAI
 
 </div>
+<!-- TOMOAI:FOOTER:END -->
